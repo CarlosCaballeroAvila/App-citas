@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="445.0" prefWidth="292.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.Creditos">
+   <children>
+      <ImageView fitHeight="445.0" fitWidth="352.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@gris.png" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#080808" height="445.0" opacity="0.73" stroke="BLACK" strokeType="INSIDE" width="292.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#08080800" height="422.0" layoutX="13.0" layoutY="14.0" stroke="#d7d7df" strokeType="INSIDE" strokeWidth="10.0" width="267.0" />
+      <Label layoutX="106.0" layoutY="29.0" style="-fx-effect: DropShadow;" text="Creditos">
+         <font>
+            <Font name="A Dream Come True" size="48.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.8181818470810399" endY="0.25757580092459015" startX="0.8181818619822011" startY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <Label layoutX="41.0" layoutY="91.0" style="-fx-effect: DropShadow;" text="Kevin Emmanuel Martinez Chan">
+         <font>
+            <Font name="A Dream Come True" size="32.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.8181818470810399" endY="0.25757580092459015" startX="0.8181818619822011" startY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <Label layoutX="73.0" layoutY="139.0" style="-fx-effect: DropShadow;" text="Luis Mario Ruelas Que">
+         <font>
+            <Font name="A Dream Come True" size="32.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.8181818470810399" endY="0.25757580092459015" startX="0.8181818619822011" startY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <Label layoutX="48.0" layoutY="180.0" style="-fx-effect: DropShadow;" text="Carlos Felipe Caballero Avila">
+         <font>
+            <Font name="A Dream Come True" size="32.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.8181818470810399" endY="0.25757580092459015" startX="0.8181818619822011" startY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <Label layoutX="51.0" layoutY="225.0" style="-fx-effect: DropShadow;" text="Angel Bernardo Sosa Chacon">
+         <font>
+            <Font name="A Dream Come True" size="32.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.8181818470810399" endY="0.25757580092459015" startX="0.8181818619822011" startY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <Label layoutX="37.0" layoutY="283.0" prefHeight="41.0" prefWidth="220.0" style="-fx-effect: DropShadow;" text="PROGRAMACION DE INTERFACES GRÁFICAS DEL USUARIO">
+         <font>
+            <Font name="A Dream Come True" size="20.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.8181818470810399" endY="0.25757580092459015" startX="0.8181818619822011" startY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <Label layoutX="88.0" layoutY="362.0" prefHeight="41.0" prefWidth="118.0" style="-fx-effect: DropShadow;" text="Cuarto Semestre grupo B">
+         <font>
+            <Font name="A Dream Come True" size="20.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.8181818470810399" endY="0.25757580092459015" startX="0.8181818619822011" startY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <Label layoutX="88.0" layoutY="324.0" prefHeight="41.0" prefWidth="118.0" style="-fx-effect: DropShadow;" text="Jose C. Aguilar Canepa">
+         <font>
+            <Font name="A Dream Come True" size="20.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.8181818470810399" endY="0.25757580092459015" startX="0.8181818619822011" startY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+   </children>
+</AnchorPane>

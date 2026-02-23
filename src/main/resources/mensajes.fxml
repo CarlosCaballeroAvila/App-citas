@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="580.0" prefWidth="380.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.Mensajes">
+   <children>
+      <ImageView fitHeight="580.0" fitWidth="380.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@gris.png" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#080808" height="580.0" opacity="0.74" stroke="BLACK" strokeType="INSIDE" width="380.0" />
+      <ScrollPane fitToWidth="true" layoutY="51.0" prefHeight="469.0" prefWidth="380.0" style="-fx-background-color: transparent;; -fx-background: transparent;;">
+         <content>
+            <VBox prefHeight="666.0" prefWidth="224.0">
+               <children>
+                  <Pane prefHeight="222.0" prefWidth="237.0">
+                     <children>
+                        <Label layoutX="112.0" layoutY="14.0" text="Papu1">
+                           <font>
+                              <Font name="Cambria" size="20.0" />
+                           </font></Label>
+                        <ImageView fitHeight="98.0" fitWidth="100.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@sin%20fto.jpeg" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="112.0" layoutY="44.0" prefHeight="61.0" prefWidth="263.0" text="Entonces que dices al final">
+                           <font>
+                              <Font size="14.0" />
+                           </font></Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="222.0" prefWidth="237.0">
+                     <children>
+                        <Label layoutX="112.0" layoutY="14.0" text="Papu2">
+                           <font>
+                              <Font name="Cambria" size="20.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="98.0" fitWidth="100.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@sin%20fto.jpeg" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="112.0" layoutY="50.0" prefHeight="61.0" prefWidth="263.0" text="Tu: No la verdad es que no me interesas amigo">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="222.0" prefWidth="237.0">
+                     <children>
+                        <Label layoutX="112.0" layoutY="14.0" text="Papu3">
+                           <font>
+                              <Font name="Cambria" size="20.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="98.0" fitWidth="100.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@sin%20fto.jpeg" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="112.0" layoutY="50.0" prefHeight="61.0" prefWidth="263.0" text="Entonces que dices al final">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="222.0" prefWidth="237.0">
+                     <children>
+                        <Label layoutX="112.0" layoutY="14.0" text="Papu4">
+                           <font>
+                              <Font name="Cambria" size="20.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="98.0" fitWidth="100.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@sin%20fto.jpeg" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="112.0" layoutY="50.0" prefHeight="61.0" prefWidth="263.0" text="Tu: No la verdad es que no me interesas amigo">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="222.0" prefWidth="237.0">
+                     <children>
+                        <Label layoutX="112.0" layoutY="14.0" text="Papu5">
+                           <font>
+                              <Font name="Cambria" size="20.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="98.0" fitWidth="100.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@sin%20fto.jpeg" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="112.0" layoutY="44.0" prefHeight="61.0" prefWidth="263.0" text="Entonces que dices al final">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="222.0" prefWidth="237.0">
+                     <children>
+                        <Label layoutX="112.0" layoutY="14.0" text="Papu6">
+                           <font>
+                              <Font name="Cambria" size="20.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="98.0" fitWidth="100.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@sin%20fto.jpeg" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="112.0" layoutY="50.0" prefHeight="61.0" prefWidth="263.0" text="Tu: No la verdad es que no me interesas amigo">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+               </children>
+            </VBox>
+         </content>
+      </ScrollPane>
+      <Button fx:id="BotonPefilUsuario" layoutX="260.0" layoutY="535.0" mnemonicParsing="false" onAction="#AbrirVentanaPerfilUsuario" style="-fx-background-radius: 100; -fx-background-color: transparent;">
+         <graphic>
+            <ImageView fitHeight="32.0" fitWidth="46.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@user.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="BotonPantallaPrincipalM" layoutX="160.0" layoutY="535.0" mnemonicParsing="false" onAction="#AbrirVentanaPrincipal" style="-fx-background-radius: 100; -fx-background-color: transparent;">
+         <graphic>
+            <ImageView fitHeight="34.0" fitWidth="29.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@home%20(1).png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Button layoutX="50.0" layoutY="535.0" mnemonicParsing="false" style="-fx-background-radius: 100; -fx-background-color: transparent;">
+         <graphic>
+            <ImageView fitHeight="32.0" fitWidth="43.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@comments%20(1).png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Button fx:id="BotonNotificacionesM" layoutX="301.0" layoutY="14.0" mnemonicParsing="false" onAction="#AbrirVentanaInteresadosEnTi" style="-fx-background-radius: 100; -fx-background-color: transparent;">
+         <graphic>
+            <ImageView fitHeight="35.0" fitWidth="31.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@bell%20(1).png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Label layoutX="24.0" layoutY="12.0" prefHeight="40.0" prefWidth="55.0" style="-fx-effect: DropShadow;" text="Chats">
+         <font>
+            <Font name="A Dream Come True" size="38.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.8181818470810399" endY="0.25757580092459015" startX="0.8181818619822011" startY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+   </children>
+</AnchorPane>

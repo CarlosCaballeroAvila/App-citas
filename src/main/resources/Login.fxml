@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="580.0" prefWidth="380.0" style="-fx-background-image: url(&quot;Kevin-Pesonal/Desktop/fondo_patron_380x580&quot;); -fx-background-color: #0F0F14;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.Login">
+   <children>
+      <ImageView fitHeight="590.0" fitWidth="390.0" layoutX="-3.0" layoutY="-10.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@gris.png" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#080808cf" height="580.0" layoutX="1.0" layoutY="-5.0" stroke="BLACK" strokeType="INSIDE" width="380.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#08080800" height="520.0" layoutX="30.0" layoutY="30.0" stroke="#d7d7df" strokeType="INSIDE" strokeWidth="10.0" width="320.0" />
+      <VBox alignment="TOP_CENTER" depthTest="ENABLE" layoutX="20.0" layoutY="20.0" nodeOrientation="LEFT_TO_RIGHT" prefHeight="540.0" prefWidth="340.0" spacing="1.0" style="-fx-background-radius: 100;">
+         <children>
+            <Button fx:id="BotonCreditos" mnemonicParsing="false" onAction="#AbrirVentanaCreditos" style="-fx-background-color: transparent;">
+               <graphic>
+                  <ImageView fitHeight="200.0" fitWidth="194.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@Spicy%20Love%20-%20logo.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Label style="-fx-effect: DropShadow;" text="Spicy Love">
+               <font>
+                  <Font name="A Dream Come True" size="73.0" />
+               </font>
+               <textFill>
+                  <LinearGradient endX="0.8181818470810399" endY="0.25757580092459015" startX="0.8181818619822011" startY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Label>
+            <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0" spacing="30.0">
+               <children>
+                  <Button fx:id="BotonCrearCuenta" cache="true" contentDisplay="CENTER" lineSpacing="5.0" mnemonicParsing="false" onAction="#AbrirVentanaCrearCuenta" prefHeight="30.0" prefWidth="150.0" style="-fx-background-radius: 100; -fx-background-color: radial-gradient(center 50% 50%, radius 80%, #ff416c, #ff4b2b); -fx-effect: DropShadow;" text="Crear Cuenta " textFill="WHITE">
+                     <font>
+                        <Font name="Cambria Math" size="16.0" />
+                     </font></Button>
+                  <Button fx:id="BotonInicioSesion" contentDisplay="CENTER" mnemonicParsing="false" onAction="#AbrirVentanaIniciarSesion" prefHeight="30.0" prefWidth="150.0" style="-fx-background-radius: 100; -fx-background-color: radial-gradient(center 50% 50%, radius 80%, #ff416c, #ff4b2b);" text="Iniciar Sesion " textFill="WHITE">
+                     <font>
+                        <Font name="Cambria Math" size="16.0" />
+                     </font></Button>
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets top="20.0" />
+         </padding>
+      </VBox>
+   </children>
+</AnchorPane>

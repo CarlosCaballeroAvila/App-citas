@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="300.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.FormularioDeContacto">
+   <children>
+      <ImageView fitHeight="459.0" fitWidth="311.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@gris.png" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#080808cf" height="459.0" layoutX="-6.0" opacity="0.75" stroke="BLACK" strokeType="INSIDE" width="312.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#08080800" height="428.0" layoutX="17.0" layoutY="11.0" stroke="#d7d7df" strokeType="INSIDE" strokeWidth="3.0" width="267.0" />
+      <HBox layoutX="17.0" layoutY="14.0" prefHeight="26.0" prefWidth="38.0" />
+      <VBox alignment="TOP_CENTER" layoutX="38.0" layoutY="22.0" prefHeight="406.0" prefWidth="224.0" spacing="20.0">
+         <children>
+            <Label alignment="TOP_CENTER" prefHeight="35.0" prefWidth="216.0" style="-fx-effect: DropShadow;" text="ELIGE EL MEDIO DE CONTACTO">
+               <font>
+                  <Font name="A Dream Come True" size="37.0" />
+               </font>
+               <textFill>
+                  <LinearGradient endX="0.8181818470810399" endY="0.25757580092459015" startX="0.8181818619822011" startY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Label>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="25.0">
+               <children>
+                  <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="100.0" spacing="20.0">
+                     <children>
+                        <RadioButton mnemonicParsing="false" text="Telefono" textFill="WHITE">
+                           <font>
+                              <Font name="Cambria Math" size="13.0" />
+                           </font>
+                        </RadioButton>
+                        <RadioButton mnemonicParsing="false" text="E-mail" textFill="WHITE">
+                           <font>
+                              <Font name="Cambria Math" size="13.0" />
+                           </font>
+                        </RadioButton>
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="114.0" spacing="20.0">
+                     <children>
+                        <RadioButton mnemonicParsing="false" text="Redes Sociales" textFill="WHITE">
+                           <font>
+                              <Font name="Cambria Math" size="13.0" />
+                           </font>
+                        </RadioButton>
+                        <RadioButton mnemonicParsing="false" text="En persona" textFill="WHITE">
+                           <font>
+                              <Font name="Cambria Math" size="13.0" />
+                           </font>
+                        </RadioButton>
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <TextField prefHeight="115.0" prefWidth="224.0" text="Escribe lo que le quieres decir a tu love " />
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="20.0">
+               <children>
+                  <Button fx:id="BotonVolverFC" alignment="CENTER" mnemonicParsing="false" onAction="#AbrirVentanaPrincipal" prefHeight="20.0" prefWidth="80.0" style="-fx-background-radius: 50; -fx-background-color: radial-gradient(center 50% 50%, radius 80%, #ff416c, #ff4b2b);" text="Volver" textFill="WHITE">
+                     <effect>
+                        <DropShadow height="14.04" offsetX="1.0" offsetY="1.5" radius="8.274999999999999" width="21.06">
+                           <color>
+                              <Color red="1.0" />
+                           </color>
+                        </DropShadow>
+                     </effect>
+                  </Button>
+                  <Button fx:id="BotonEnviarFC" alignment="CENTER" mnemonicParsing="false" onAction="#AbrirVentanaMensajes" prefHeight="20.0" prefWidth="80.0" style="-fx-background-radius: 50; -fx-background-color: radial-gradient(center 50% 50%, radius 80%, #ff416c, #ff4b2b);" text="Enviar" textFill="WHITE">
+                     <effect>
+                        <DropShadow height="14.04" offsetX="1.0" offsetY="1.5" radius="8.274999999999999" width="21.06">
+                           <color>
+                              <Color red="1.0" />
+                           </color>
+                        </DropShadow>
+                     </effect>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
